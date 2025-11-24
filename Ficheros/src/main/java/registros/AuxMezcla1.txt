@@ -1,0 +1,4 @@
+2,CHAP.docx,2025-11-11,00:04:08,1
+4,CREADONUEVO.pptx,2025-11-11,00:05:06,2
+1,lab2UribeJair.txt,2025-11-11,00:03:39,0
+3,Noboa_Jhadith_Prueba_MD.xlsx,2025-11-11,00:04:25,1
